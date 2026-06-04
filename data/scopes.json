@@ -1,0 +1,42 @@
+[
+  {
+    "id": "sample-1",
+    "company": "Harbour Build Pte Ltd",
+    "address": "1 Raffles Place, Singapore 048616",
+    "scope": "Facade inspection, access planning, and staged repair works for a commercial tower.",
+    "status": "Active",
+    "value": 285000,
+    "lat": 1.2833,
+    "lng": 103.8519
+  },
+  {
+    "id": "sample-2",
+    "company": "Northlink Systems",
+    "address": "31 Woodlands Close, Singapore 737855",
+    "scope": "Data cabling, server room upgrades, and handover documentation for industrial tenants.",
+    "status": "Planning",
+    "value": 96000,
+    "lat": 1.4397,
+    "lng": 103.7889
+  },
+  {
+    "id": "sample-3",
+    "company": "East Coast Facilities",
+    "address": "11 Marine Parade Central, Singapore 449049",
+    "scope": "Preventive maintenance route for retail assets, including monthly reporting.",
+    "status": "Active",
+    "value": 142000,
+    "lat": 1.3039,
+    "lng": 103.9122
+  },
+  {
+    "id": "sample-4",
+    "company": "Jurong Process Group",
+    "address": "2 International Business Park, Singapore 609930",
+    "scope": "M&E replacement package awaiting client permit approval.",
+    "status": "On hold",
+    "value": 415000,
+    "lat": 1.3265,
+    "lng": 103.7069
+  }
+]

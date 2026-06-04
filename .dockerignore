@@ -1,0 +1,4 @@
+data/backups
+data/audit.log
+node_modules
+.DS_Store
